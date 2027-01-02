@@ -33,7 +33,7 @@ Collecting retro games is both a hobby and an investment. This list helps collec
 - **[The 725 Club](https://the725club.com/)** - Specialized database for SNES/Super Famicom and Game Boy Advance collections with Japanese import focus.
 - **[RF Generation](http://www.rfgeneration.com/)** - Extensive database with collection tracking across all platforms.
 - **[VGCollect](https://vgcollect.com/)** - Collection management with barcode scanning and value tracking.
-- **[PixelPulse News N64 Release List](https://pixelpulsenews.42web.io/n64-games-list/)** - Complete catalogue of all 286 North American N64 releases, with a source and check date on every row.
+- **[PixelPulse News N64 Release List](https://pixelpulse-clj.pages.dev/n64-games-list/)** - Complete catalogue of all 286 North American N64 releases, with a source and check date on every row.
 
 ### Regional Focus
 - **[Nintendo Age](https://www.nintendoage.com/)** - NES/Famicom focused with rarity guides and forums.
